@@ -3,63 +3,175 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Nestling — Privacy Policy</title>
-<meta name="description" content="Privacy policy for Nestling's Pinterest integration." />
+<title>Nestling — Birth Affirmation Cards for a Calm, Positive Birth</title>
+<meta name="description" content="Hand-painted watercolour birth affirmation cards for a calm, positive birth — a daily ritual, a birth-room tool, and a keepsake gift. Where calm begins." />
+<meta property="og:title" content="Nestling — Birth Affirmation Cards" />
+<meta property="og:description" content="Hand-painted affirmation cards for a calm, positive birth. Where calm begins." />
+<meta property="og:type" content="website" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Montserrat:wght@300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet" />
 <style>
-  :root{ --blush:#FFE3E0; --gold:#C0A058; --bronze:#8A6D4B; --cocoa:#593930; --cream:#FBF7F3;
-         --serif:'Cormorant Garamond',Georgia,serif; --body:'Montserrat',Arial,sans-serif; }
+  :root{
+    --blush:#FFE3E0; --blush-50:#FFF4F2; --peach:#FADFD6; --rose:#ECCFC9; --mauve:#D9B8B0;
+    --gold:#C0A058; --bronze:#8A6D4B; --cocoa:#593930; --cream:#FBF7F3;
+    --serif:'Cormorant Garamond',Georgia,serif; --script:'Pinyon Script',cursive; --body:'Montserrat',Arial,sans-serif;
+    --shadow:0 14px 40px rgba(89,57,48,.12);
+  }
   *{margin:0;padding:0;box-sizing:border-box}
-  body{background:var(--blush);color:var(--cocoa);font-family:var(--body);font-weight:400;line-height:1.7;padding:64px 20px 96px}
-  .wrap{max-width:720px;margin:0 auto;background:var(--cream);border:1px solid #E7CFC7;border-radius:16px;
-        padding:56px 48px;box-shadow:0 18px 48px rgba(89,57,48,.10)}
-  header{text-align:center;border-bottom:1px solid #E7CFC7;padding-bottom:24px;margin-bottom:28px}
-  .mark{font-family:var(--serif);font-size:40px;font-weight:600;color:var(--gold);letter-spacing:.01em}
-  .tag{font-family:var(--serif);font-style:italic;color:var(--bronze);font-size:18px;margin-top:2px}
-  h1{font-family:var(--serif);font-weight:600;font-size:30px;margin-top:18px}
-  .eff{font-size:13px;letter-spacing:.04em;color:var(--bronze);margin-top:6px}
-  h2{font-family:var(--serif);font-weight:600;font-size:21px;color:var(--cocoa);margin:26px 0 6px}
-  p{font-size:15.5px;margin:6px 0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--body);color:var(--cocoa);background:var(--blush-50);line-height:1.7;font-weight:400}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
   a{color:var(--bronze)}
-  footer{margin-top:36px;padding-top:18px;border-top:1px solid #E7CFC7;font-size:13px;color:var(--bronze);text-align:center}
+  .btn{display:inline-block;font-family:var(--body);font-weight:500;font-size:15px;letter-spacing:.04em;
+    padding:15px 30px;border-radius:999px;text-decoration:none;transition:.2s}
+  .btn-primary{background:var(--cocoa);color:#fff}
+  .btn-primary:hover{background:#48291f}
+  .btn-ghost{border:1.5px solid var(--gold);color:var(--bronze);background:transparent}
+  .btn-ghost:hover{background:var(--cream)}
+  .eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--bronze)}
+
+  /* header */
+  header{position:sticky;top:0;z-index:10;background:rgba(255,244,242,.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--mauve)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;max-width:1080px;margin:0 auto}
+  .brand{font-family:var(--serif);font-weight:600;font-size:24px;color:var(--gold);letter-spacing:.02em;text-decoration:none}
+  .nav a.shop{font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+
+  /* hero */
+  .hero{text-align:center;padding:84px 0 56px;background:
+    radial-gradient(60% 50% at 50% 0%, var(--peach) 0%, var(--blush-50) 70%)}
+  .hero .tagline{font-family:var(--script);font-size:34px;color:var(--bronze)}
+  .hero h1{font-family:var(--serif);font-weight:600;font-size:52px;line-height:1.1;margin:8px auto 18px;max-width:18ch}
+  .hero p.sub{font-size:18px;max-width:52ch;margin:0 auto 28px;color:#6b4a3f}
+  .cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+  /* gallery */
+  .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:24px 0 8px}
+  .gallery img{width:100%;border-radius:12px;box-shadow:var(--shadow)}
+  @media(max-width:760px){.gallery{grid-template-columns:repeat(2,1fr)}}
+
+  section{padding:64px 0}
+  .center{text-align:center;max-width:60ch;margin:0 auto}
+  h2{font-family:var(--serif);font-weight:600;font-size:36px;line-height:1.15;margin-bottom:14px}
+
+  /* benefits */
+  .benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:40px}
+  .benefit{background:var(--cream);border:1px solid #EBD8D0;border-radius:16px;padding:30px 26px;text-align:center}
+  .benefit .ic{font-size:26px}
+  .benefit h3{font-family:var(--serif);font-weight:600;font-size:22px;margin:10px 0 6px}
+  .benefit p{font-size:15px;color:#6b4a3f}
+  @media(max-width:760px){.benefits{grid-template-columns:1fr}}
+
+  /* affirmations strip */
+  .affirms{background:var(--rose);text-align:center}
+  .affirms .quote{font-family:var(--script);font-size:40px;color:var(--cocoa);line-height:1.2;margin:10px 0}
+  .affirms .rule{width:60px;height:1px;background:var(--gold);margin:22px auto}
+
+  /* freebie */
+  .freebie{background:linear-gradient(180deg,var(--blush) 0%,var(--peach) 100%);text-align:center}
+  .freebie form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:24px auto 10px;max-width:480px}
+  .freebie input[type=email]{flex:1;min-width:220px;padding:14px 18px;border:1.5px solid var(--mauve);border-radius:999px;
+    font-family:var(--body);font-size:15px;background:#fff;color:var(--cocoa)}
+  .freebie .small{font-size:13px;color:var(--bronze)}
+
+  /* gift */
+  .gift{text-align:center}
+  .gift .eyebrow{display:block;margin-bottom:10px}
+
+  footer{background:var(--cocoa);color:#f3e7e2;text-align:center;padding:46px 24px}
+  footer .fbrand{font-family:var(--serif);font-size:26px;color:var(--gold)}
+  footer .links{margin:14px 0;font-size:14px}
+  footer a{color:#f3e7e2;text-decoration:none;margin:0 10px}
+  footer a:hover{color:#fff;text-decoration:underline}
+  footer .fine{font-size:12px;color:#c9a99e;margin-top:10px;letter-spacing:.04em}
 </style>
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <div class="mark">Nestling</div>
-      <div class="tag">where calm begins</div>
-      <h1>Privacy Policy</h1>
-      <div class="eff">Effective date: 20 June 2026</div>
-    </header>
-
-    <h2>Who we are</h2>
-    <p>Nestling creates pregnancy and birth affirmation cards. Contact us at <a href="mailto:hello@nestling.co">hello@nestling.co</a> or on Instagram <a href="https://instagram.com/nestling.co">@nestling.co</a>.</p>
-
-    <h2>What this policy covers</h2>
-    <p>This policy covers the <strong>Nestling Pinterest integration</strong> (“the App”) — a private automation we use to publish our own Nestling content to our own Pinterest account. It is not a public-facing product offered to other users.</p>
-
-    <h2>What the App accesses</h2>
-    <p>Through the official Pinterest API (with our authorisation), the App reads our own Pinterest board information needed to publish, and creates Pins on our own Nestling account. It does not access, collect, or process any other Pinterest user’s data.</p>
-
-    <h2>Data we collect</h2>
-    <p>The App collects no personal data from Pinterest users or visitors. It stores only the OAuth tokens needed to post to our own account, held securely on our private infrastructure and never sold or shared.</p>
-
-    <h2>How we use access</h2>
-    <p>Solely to schedule and publish Nestling’s own affirmation content to our Pinterest boards. We do not use Pinterest access for advertising profiling, resale, or any purpose beyond publishing our own posts.</p>
-
-    <h2>Storage &amp; security</h2>
-    <p>Access tokens are stored securely on private infrastructure we control and can be revoked at any time from our Pinterest account settings. We do not transfer this data to third parties.</p>
-
-    <h2>Data retention &amp; removal</h2>
-    <p>We retain only the credentials required to operate the App. To request revocation or deletion, contact us at the address above; tokens can also be revoked directly in Pinterest.</p>
-
-    <h2>Changes</h2>
-    <p>We may update this policy; the effective date above reflects the latest version.</p>
-
-    <footer>© Nestling · <a href="mailto:hello@nestling.co">hello@nestling.co</a> · Instagram @nestling.co</footer>
+<header>
+  <div class="nav">
+    <a class="brand" href="#top">Nestling</a>
+    <a class="shop" href="https://www.etsy.com/uk/shop/NestlingCo">Shop the deck →</a>
   </div>
+</header>
+
+<a id="top"></a>
+<section class="hero">
+  <div class="wrap">
+    <div class="tagline">where calm begins</div>
+    <h1>Birth affirmation cards for a calm, positive birth.</h1>
+    <p class="sub">Hand-painted watercolour cards with gentle words to hold through pregnancy, labour and the birth room — a daily ritual, a birth-room tool, and a keepsake you'll treasure.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://www.etsy.com/uk/shop/NestlingCo">Shop the deck</a>
+      <a class="btn btn-ghost" href="#free">Get a free affirmation</a>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="gallery">
+    <img src="cards/card1.png" alt="Inhale peace, exhale tension — birth affirmation card" loading="lazy" />
+    <img src="cards/card3.png" alt="I give myself permission to ask for what I need — birth affirmation card" loading="lazy" />
+    <img src="cards/card5.png" alt="Upright, forward and open, I make space for my baby — birth affirmation card" loading="lazy" />
+    <img src="cards/card7.png" alt="Each wave brings me closer to meeting my baby — birth affirmation card" loading="lazy" />
+  </div>
+</div>
+
+<section>
+  <div class="wrap center">
+    <div class="eyebrow">Calm in your hands, not on a screen</div>
+    <h2>The beautiful, hold-in-your-hands version of hypnobirthing.</h2>
+    <p>Affirmations work best as a quiet daily practice. Nestling turns that practice into something tactile and lovely — a deck you'll actually want to display, breathe with, and keep long after baby arrives.</p>
+    <div class="benefits">
+      <div class="benefit"><div class="ic">🤍</div><h3>A daily ritual</h3><p>Read one each morning to set a calm, grounded tone through pregnancy.</p></div>
+      <div class="benefit"><div class="ic">🌙</div><h3>A birth-room tool</h3><p>Pack them in your hospital bag to breathe through each wave. Your partner can read them aloud, too.</p></div>
+      <div class="benefit"><div class="ic">🎁</div><h3>A keepsake gift</h3><p>The baby-shower or push present that's a little different — for her, not just the baby.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="affirms">
+  <div class="wrap">
+    <div class="eyebrow">Words when you need them most</div>
+    <div class="quote">I trust my body to birth my baby</div>
+    <div class="rule"></div>
+    <div class="quote">Each wave brings me closer to meeting my baby</div>
+  </div>
+</section>
+
+<section class="freebie" id="free">
+  <div class="wrap center">
+    <div class="eyebrow">A little gift</div>
+    <h2>Your free affirmation print 🤍</h2>
+    <p>Pop in your email and we'll send you a free hand-painted affirmation to download, print, or set as your phone wallpaper.</p>
+    <!-- TO CAPTURE EMAILS: replace the form's action with your MailerLite/Kit embedded-form action.
+         Until then, the link below delivers the printable directly. See README.md. -->
+    <form action="REPLACE_WITH_MAILERLITE_FORM_ACTION" method="post">
+      <input type="email" name="email" placeholder="your@email.com" required aria-label="Email address" />
+      <button class="btn btn-primary" type="submit">Send my affirmation</button>
+    </form>
+    <p class="small">Prefer to grab it now? <a href="downloads/inhale-peace-exhale-tension-affirmation.pdf">Download the free print →</a></p>
+  </div>
+</section>
+
+<section class="gift">
+  <div class="wrap center">
+    <span class="eyebrow">The gift that says "I've got you"</span>
+    <h2>Looking for a thoughtful gift?</h2>
+    <p>A standout baby shower gift, push present, or "thinking of you" for an expecting mum — beautiful enough to leave out, gentle enough to actually use.</p>
+    <p style="margin-top:22px"><a class="btn btn-primary" href="https://www.etsy.com/uk/shop/NestlingCo">Shop on Etsy</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="fbrand">Nestling</div>
+  <div class="tagline" style="font-family:var(--serif);font-style:italic;color:#e6c98f">where calm begins</div>
+  <div class="links">
+    <a href="https://www.etsy.com/uk/shop/NestlingCo">Etsy Shop</a> ·
+    <a href="https://instagram.com/nestling.co">Instagram @nestling.co</a> ·
+    <a href="privacy/">Privacy Policy</a> ·
+    <a href="mailto:hello@nestling.co">Contact</a>
+  </div>
+  <div class="fine">© Nestling · Hand-painted birth affirmation cards</div>
+</footer>
 </body>
 </html>
